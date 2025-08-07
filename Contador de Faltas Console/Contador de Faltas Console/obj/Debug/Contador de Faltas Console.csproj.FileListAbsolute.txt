@@ -1,0 +1,12 @@
+C:\Users\ADM\Desktop\Contador de Faltas Console\Contador de Faltas Console\bin\Debug\Contador de Faltas Console.exe.config
+C:\Users\ADM\Desktop\Contador de Faltas Console\Contador de Faltas Console\bin\Debug\Contador de Faltas Console.exe
+C:\Users\ADM\Desktop\Contador de Faltas Console\Contador de Faltas Console\bin\Debug\Contador de Faltas Console.pdb
+C:\Users\ADM\Desktop\Contador de Faltas Console\Contador de Faltas Console\obj\Debug\Contador de Faltas Console.csprojResolveAssemblyReference.cache
+C:\Users\ADM\Desktop\Contador de Faltas Console\Contador de Faltas Console\obj\Debug\Contador de Faltas Console.exe
+C:\Users\ADM\Desktop\Contador de Faltas Console\Contador de Faltas Console\obj\Debug\Contador de Faltas Console.pdb
+D:\Programas\Contador de Faltas Console\Contador de Faltas Console\bin\Debug\Contador de Faltas Console.exe.config
+D:\Programas\Contador de Faltas Console\Contador de Faltas Console\bin\Debug\Contador de Faltas Console.exe
+D:\Programas\Contador de Faltas Console\Contador de Faltas Console\bin\Debug\Contador de Faltas Console.pdb
+D:\Programas\Contador de Faltas Console\Contador de Faltas Console\obj\Debug\Contador de Faltas Console.csprojResolveAssemblyReference.cache
+D:\Programas\Contador de Faltas Console\Contador de Faltas Console\obj\Debug\Contador de Faltas Console.exe
+D:\Programas\Contador de Faltas Console\Contador de Faltas Console\obj\Debug\Contador de Faltas Console.pdb
